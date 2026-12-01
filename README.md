@@ -45,8 +45,8 @@
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
+| [**EcoAlerta**](https://github.com/marcosvf252525/EcoAlerta-App) | App Android que muestra la calidad del aire (CO₂, PM2.5/PM10, temperatura y humedad) medida con sensores Arduino y ESP32, con gráficos, alertas por niveles, explicaciones con IA (Gemini) y pruebas unitarias. | Java, Android, Arduino, ESP32, Gemini |
 | [**Mesa de Partes virtual**](https://github.com/marcosvf252525/MesaDePartes1) | Sistema web para presentar trámites en línea, con registro e inicio de sesión seguros (contraseñas cifradas, consultas preparadas, validación en servidor). | PHP, MySQL, Bootstrap, jQuery |
-| **EcoSystem** · *próximamente* | App Android que muestra la calidad del aire (PM10, CO2) con datos de sensores conectados a Arduino y ESP32, con gráficos y alertas. | Java, Android Studio, Arduino, ESP32 |
 | **Menú Digital Interactivo** · *próximamente* | Aplicación web de pedidos para restaurantes, con gestión de productos, inventario y órdenes, y diseño responsivo. | Python, Django, React, SQLite |
 
 ## Certificaciones — Universidad Autónoma del Perú
