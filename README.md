@@ -1,6 +1,6 @@
 # Hola, soy Marcos Villafuerte Fajardo 👋
 
-**Bachiller en Ingeniería de Sistemas** · Soporte TI · Redes · Bases de Datos
+**Bachiller en Ingeniería de Sistemas** · Soporte TI · Redes · Bases de Datos<br>
 📍 Lima, Perú · Disponibilidad inmediata
 
 ---
@@ -16,7 +16,7 @@
 
 ## Tecnologías
 
-**Lenguajes y frameworks**
+**Lenguajes y frameworks**<br>
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
@@ -25,12 +25,14 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-**Bases de datos**
+
+**Bases de datos**<br>
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
-**Redes, hardware y herramientas**
+
+**Redes, hardware y herramientas**<br>
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white)
